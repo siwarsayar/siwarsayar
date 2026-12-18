@@ -1,22 +1,19 @@
 # Hi, I'm Siwar Sayar 👋
 
-Welcome to my GitHub profile! 👀
+Welcome to my GitHub profile!
 
-- 🎓 Data Science Student at polytechnique Sousse .
-- 🔍 Passionate about data, AI, BI and building clean web interfaces.
-- 🚀 Currently looking for a **PFE internship** in Data Science, AI,
-BI, frontend development or UI/UX.
-- 📫 Reach me at siwarsayar@gmail.com. I'm always open to new
-opportunities and connections.
+- 🎓 Data Science Engineering student at **Polytechnic School of Sousse**.
+- 💻 Software Engineering background with an interest in AI, Machine Learning and Full-Stack Development.
+- 🚀 Looking for a **Final-Year Engineering Internship (PFE)** in Data Science, AI or Software Development.
+- 📫 Reach me at **siwarsayar@gmail.com**
+ I'm always open to new opportunities and connections.
 
 ## About Me
 
-I am a motivated and curious engineering student combining
-**full-stack web development** with **data science and business
-intelligence**. Through my internships, I have built web platforms,
-designed ETL pipelines and created decision-making dashboards. I enjoy
-turning data and ideas into useful, well-designed products, and I'm
-ready to take on new challenges.
+I am a Data Science Engineering student with a background in Software Engineering. 
+My interests include Artificial Intelligence, Machine Learning, predictive modeling, 
+and software development. I enjoy building intelligent applications and developing 
+practical solutions by combining data science and software engineering.
 
 ## Tech Stack
 
