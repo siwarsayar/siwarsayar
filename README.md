@@ -15,6 +15,13 @@ My interests include Artificial Intelligence, Machine Learning, predictive model
 and software development. I enjoy building intelligent applications and developing 
 practical solutions by combining data science and software engineering.
 
+## Featured Projects
+
+- ⚡ **Energy Demand Forecasting** – Electricity demand prediction using Machine Learning and time-series analysis.
+- 🤖 **AI Finance Agent** – Local AI agent integrating Spring AI, Ollama, MCP and RAG.
+- 💄 **Virtual Makeup Assistant** – Real-time virtual makeup application using Python, OpenCV and MediaPipe.
+- 🏢 **SpaceSpotter** – Event-space booking platform built with React, NestJS and a microservices architecture.
+
 ## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -26,7 +33,8 @@ practical solutions by combining data science and software engineering.
 ## Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/siwar-sayar/)
-
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/siwarsayar)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:siwarsayar@gmail.com)
 Thanks for visiting my GitHub profile. Let's collaborate and learn together!
 
 <!--
