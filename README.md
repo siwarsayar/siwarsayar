@@ -20,7 +20,7 @@ ready to take on new challenges.
 
 ## Let's Connect
 
-[![LinkedIn](https://www.linkedin.com/in/siwar-sayar/)
+[![https://www.linkedin.com/in/siwar-sayar/](https://www.linkedin.com/in/siwar-sayar/)
 
 Thanks for visiting my GitHub profile. Let's collaborate and learn together!
 
